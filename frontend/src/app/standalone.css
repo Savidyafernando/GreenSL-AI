@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body { background: #faf7f0; color: #143825; font-family: Arial, sans-serif; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; }
+button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid #3e7452; outline-offset: 3px; }
+.standalone-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; padding: 20px 32px; background: #143825; color: #fff; }
+.standalone-brand { font-size: 24px; font-weight: 700; text-decoration: none; }
+.standalone-brand span { display: block; margin-top: 4px; font-size: 12px; font-weight: 400; color: #dce9df; }
+.standalone-header nav { display: flex; flex-wrap: wrap; gap: 20px; }
+.standalone-header nav a { color: #fff; text-decoration: none; font-weight: 600; }
+.standalone-header a:focus-visible { outline-color: #a9dbb8; }
+.standalone-footer { padding: 24px 32px; border-top: 1px solid #bdcebf; color: #53645a; background: #e8f1e9; font-size: 13px; line-height: 1.7; }
+.standalone-intro { padding: 12px 0 28px; border-bottom: 1px solid #bdcebf; margin-bottom: 28px; }
+.standalone-intro h1 { margin: 14px 0; font-size: 36px; line-height: 1.2; color: #143825; }
+.standalone-intro p { max-width: 760px; line-height: 1.8; }
+.standalone-intro .intro-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.standalone-identity { font-size: 12px; font-weight: 700; color: #3e7452; }
+img, svg, video { max-width: 100%; }
+@media (max-width: 640px) {
+  .standalone-header { padding: 18px; }
+  .standalone-intro h1 { font-size: 28px; }
+  .ga-app-frame .main-frame :where(div, section, article, label, span, p, code, h1, h2, h3) { min-width: 0; overflow-wrap: anywhere; }
+  .ga-app-frame .main-frame :where(input, select, textarea, button) { min-width: 0; max-width: 100%; }
+  .ga-app-frame .assessment-controls,
+  .ga-app-frame .workflow-pipeline-grid,
+  .ga-app-frame .da-docs-grid { grid-template-columns: minmax(0, 1fr); }
+  .ga-app-frame .fact-chip { max-width: 100%; flex-wrap: wrap; }
+  .ga-app-frame .rule-band-code { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .ga-app-frame .potential-marks-badge { white-space: normal; }
+}

@@ -1,0 +1,204 @@
+{
+  "model_name": "distilbert-base-uncased",
+  "training_parameters": {
+    "max_length": 256,
+    "train_batch_size": 8,
+    "eval_batch_size": 8,
+    "learning_rate": 2e-05,
+    "epochs": 4,
+    "weight_decay": 0.01,
+    "seed": 20260820,
+    "fp16": false
+  },
+  "device": {
+    "cuda": false,
+    "device": "cpu",
+    "gpu_name": null
+  },
+  "epochs_completed": 4.0,
+  "best_checkpoint": "<original-research-backend>/ml_outputs/trainer_checkpoints/checkpoint-474",
+  "best_validation_metric": 0.8864235764235762,
+  "validation_metrics": {
+    "eval_loss": 1.8700584173202515,
+    "eval_accuracy": 0.9109311740890689,
+    "eval_macro_precision": 0.9143033509700176,
+    "eval_macro_recall": 0.8975661375661376,
+    "eval_macro_f1": 0.8864235764235762,
+    "eval_weighted_f1": 0.9006873693108511,
+    "eval_runtime": 18.0422,
+    "eval_samples_per_second": 13.69,
+    "eval_steps_per_second": 1.718,
+    "epoch": 4.0
+  },
+  "overall_test_metrics": {
+    "subset": "all",
+    "sample_count": 292,
+    "accuracy": 0.7945205479452054,
+    "macro_precision": 0.8374135124135124,
+    "macro_recall": 0.8392843576176909,
+    "macro_f1": 0.8096198246198245,
+    "weighted_f1": 0.7753324396303848
+  },
+  "public_only_test_metrics": {
+    "subset": "public",
+    "sample_count": 62,
+    "accuracy": 0.3064516129032258,
+    "macro_precision": 0.2645484949832776,
+    "macro_recall": 0.31183574879227055,
+    "macro_f1": 0.25740949871384655,
+    "weighted_f1": 0.25324558953591214
+  },
+  "synthetic_only_test_metrics": {
+    "subset": "synthetic",
+    "sample_count": 230,
+    "accuracy": 0.9260869565217391,
+    "macro_precision": 0.9192743764172335,
+    "macro_recall": 0.9031746031746031,
+    "macro_f1": 0.8932012432012432,
+    "weighted_f1": 0.9141924259315565
+  },
+  "keyword_baseline_public": {
+    "sample_count": 62,
+    "accuracy": 0.46774193548387094,
+    "note": "Existing deterministic suggestion engine evaluated on public test rows."
+  },
+  "class_count": 45,
+  "train_size": 1261,
+  "validation_size": 247,
+  "test_size": 292,
+  "top_5_f1_classes": [
+    {
+      "label": "EQ9",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6.0
+    },
+    {
+      "label": "MR2",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6.0
+    },
+    {
+      "label": "MR7",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6.0
+    },
+    {
+      "label": "MR8",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5.0
+    },
+    {
+      "label": "SC1",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6.0
+    }
+  ],
+  "bottom_5_f1_classes": [
+    {
+      "label": "OTHER",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 12.0
+    },
+    {
+      "label": "EE1",
+      "precision": 1.0,
+      "recall": 0.07692307692307693,
+      "f1": 0.14285714285714285,
+      "support": 13.0
+    },
+    {
+      "label": "EQ5",
+      "precision": 0.125,
+      "recall": 0.5,
+      "f1": 0.2,
+      "support": 2.0
+    },
+    {
+      "label": "EE5",
+      "precision": 0.6666666666666666,
+      "recall": 0.25,
+      "f1": 0.36363636363636365,
+      "support": 8.0
+    },
+    {
+      "label": "EE4",
+      "precision": 0.38461538461538464,
+      "recall": 0.5555555555555556,
+      "f1": 0.45454545454545453,
+      "support": 9.0
+    }
+  ],
+  "common_confusion_pairs": [
+    {
+      "true_label": "EE1",
+      "predicted_label": "EQ7",
+      "count": 5
+    },
+    {
+      "true_label": "OTHER",
+      "predicted_label": "EE4",
+      "count": 5
+    },
+    {
+      "true_label": "EE1",
+      "predicted_label": "EQ6",
+      "count": 3
+    },
+    {
+      "true_label": "EE1",
+      "predicted_label": "EQ5",
+      "count": 3
+    },
+    {
+      "true_label": "EE4",
+      "predicted_label": "EQ3",
+      "count": 2
+    },
+    {
+      "true_label": "EE5",
+      "predicted_label": "EQ5",
+      "count": 2
+    },
+    {
+      "true_label": "EE5",
+      "predicted_label": "EQ6",
+      "count": 2
+    },
+    {
+      "true_label": "EE5",
+      "predicted_label": "EQ7",
+      "count": 2
+    },
+    {
+      "true_label": "EE7",
+      "predicted_label": "EE2",
+      "count": 2
+    },
+    {
+      "true_label": "OTHER",
+      "predicted_label": "SM4",
+      "count": 2
+    }
+  ],
+  "training_duration_seconds": 1001.44,
+  "timestamp": "2026-08-20T12:31:05.258492Z",
+  "model_save_path": "<original-research-backend>/models/uda_distilbert",
+  "outputs": {
+    "results_json": "<original-research-backend>/ml_outputs/uda_training_results.json",
+    "confusion_matrix_csv": "<original-research-backend>/ml_outputs/uda_confusion_matrix.csv",
+    "all_test_predictions": "<original-research-backend>/ml_outputs/uda_all_test_predictions.csv",
+    "public_test_predictions": "<original-research-backend>/ml_outputs/uda_public_test_predictions.csv"
+  }
+}

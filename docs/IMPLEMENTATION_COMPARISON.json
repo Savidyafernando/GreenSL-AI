@@ -1,0 +1,155 @@
+{
+  "comparison": "Read-only comparison between verified original standalone and latest team Green Assessment Python source. Latest integrated source used for application; original scripts/results used for research.",
+  "files": [
+    {
+      "backend_module_file": "database.py",
+      "original_available": true,
+      "same_after_package_import_normalization": false
+    },
+    {
+      "backend_module_file": "models.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "schemas.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "__init__.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "routers\\dataset.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "routers\\framework_data.py",
+      "original_available": true,
+      "same_after_package_import_normalization": false
+    },
+    {
+      "backend_module_file": "routers\\projects.py",
+      "original_available": true,
+      "same_after_package_import_normalization": false
+    },
+    {
+      "backend_module_file": "routers\\uda.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "routers\\uda_analysis.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "routers\\uda_assessments.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "routers\\uda_evidence_scoring.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "routers\\__init__.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "seed\\uda_seed.py",
+      "original_available": true,
+      "same_after_package_import_normalization": false
+    },
+    {
+      "backend_module_file": "seed\\__init__.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "services\\dataset_source_pipeline.py",
+      "original_available": true,
+      "same_after_package_import_normalization": false
+    },
+    {
+      "backend_module_file": "services\\document_extraction.py",
+      "original_available": true,
+      "same_after_package_import_normalization": false
+    },
+    {
+      "backend_module_file": "services\\recommendations.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "services\\scoring.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "services\\text_chunking.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "services\\uda_balanced_dataset.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "services\\uda_evidence_scoring.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "services\\uda_evidence_value_extraction.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "services\\uda_label_suggestions.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "services\\uda_model_inference.py",
+      "original_available": true,
+      "same_after_package_import_normalization": false
+    },
+    {
+      "backend_module_file": "services\\uda_preassessment_levels.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "services\\uda_project_analysis.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "services\\uda_provisional_labelling.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "services\\uda_recommendations.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "services\\uda_scoring.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    },
+    {
+      "backend_module_file": "services\\__init__.py",
+      "original_available": true,
+      "same_after_package_import_normalization": true
+    }
+  ]
+}

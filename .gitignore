@@ -1,0 +1,49 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+# Dependency and build output
+.venv/
+venv/
+node_modules/
+.next/
+out/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+*.egg-info/
+*.log
+.runtime/
+test-results/
+playwright-report/
+docs/LOCAL_TEST_RESULTS.json
+# Private project data and research text: never publish without permission
+*.db
+*.db-*
+*.sqlite*
+backend/green_assessment/uploads/
+backend/green_assessment/extracted_text/
+backend/green_assessment/dataset_source_docs/
+backend/green_assessment/dataset_extracted_text/
+backend/green_assessment/dataset_exports/
+dataset_exports/
+research/private/
+research/ml_outputs/
+research/models/
+backend/green_assessment/models/
+research/model_config/
+# Unused legacy illustrative labels/confidences; not research results.
+frontend/src/lib/green-assessment/prototypeData.js
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.onnx
+*.ckpt
+# Model metadata remains local pending publication/licensing approval.
+.DS_Store
+Thumbs.db

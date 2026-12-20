@@ -1,0 +1,275 @@
+{
+  "note": "Installed dependency declarations and retained notice inventory only, not legal clearance. See docs/PDF_DEPENDENCY_REPLACEMENT.md and docs/THIRD_PARTY_NOTICES.md. No project-wide license is applied.",
+  "python_packages": [
+    {
+      "package": "fastapi",
+      "installed_version": "0.141.1",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "uvicorn",
+      "installed_version": "0.52.1",
+      "declared_license": "BSD-3-Clause"
+    },
+    {
+      "package": "sqlalchemy",
+      "installed_version": "2.0.51",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "python-docx",
+      "installed_version": "1.2.0",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "openpyxl",
+      "installed_version": "3.1.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "pytesseract",
+      "installed_version": "0.3.13",
+      "declared_license": "Apache License 2.0"
+    },
+    {
+      "package": "Pillow",
+      "installed_version": "12.3.0",
+      "declared_license": "MIT-CMU"
+    },
+    {
+      "package": "torch",
+      "installed_version": "2.13.0",
+      "declared_license": "Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND MIT"
+    },
+    {
+      "package": "transformers",
+      "installed_version": "5.15.1",
+      "declared_license": "Apache 2.0 License"
+    },
+    {
+      "package": "scikit-learn",
+      "installed_version": "1.9.0",
+      "declared_license": "BSD-3-Clause"
+    },
+    {
+      "package": "accelerate",
+      "installed_version": "1.14.0",
+      "declared_license": "Apache"
+    },
+    {
+      "package": "pypdf",
+      "installed_version": "7.4.2",
+      "declared_license": "BSD-3-Clause",
+      "scope": "runtime"
+    },
+    {
+      "package": "pypdfium2",
+      "installed_version": "5.15.2",
+      "declared_license": "BSD-3-Clause, Apache-2.0, dependency licenses",
+      "scope": "runtime"
+    },
+    {
+      "package": "reportlab",
+      "installed_version": "4.5.1",
+      "declared_license": "BSD license (see license.txt for details), Copyright (c) 2000-2025, ReportLab Inc.",
+      "scope": "development/sample generation"
+    }
+  ],
+  "pdf_notice_files": [
+    {
+      "package": "pypdf",
+      "version": "7.4.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdf/LICENSE"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/SHARED/Apache-2.0.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/abseil.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/agg23.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/all_except_musl/llvm-libc.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/android/catapult.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/android/cpu_features.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/android/libunwind.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/cibw_musl/libgcc_and_libstdc++.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/dragonbox-Apache2-LLVM.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/dragonbox-Boost.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/fast_float.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/freetype.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/harfbuzz.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/highway.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/icu.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/lcms.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/libjpeg_turbo.ijg"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/libjpeg_turbo.md"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/libopenjpeg.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/libpng.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/libtiff.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/pbin_and_sbuild/brotli.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/pbin_and_sbuild/libyuv.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/pbin_musl/musl.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/pdfium-binaries.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/pdfium.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/simdutf.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/v8_xfa/bigint.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/v8_xfa/fdlibm.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/v8_xfa/fp16.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/v8_xfa/inspector_protocol.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/v8_xfa/strongtalk.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/v8_xfa/v8.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/BUILD_LICENSES/zlib.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/LICENSES/Apache-2.0.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/LICENSES/BSD-3-Clause.txt"
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.15.2",
+      "notice": "docs/third_party/pdf_dependencies/pypdfium2/LICENSES/CC-BY-4.0.txt"
+    },
+    {
+      "package": "reportlab",
+      "version": "4.5.1",
+      "notice": "docs/third_party/pdf_dependencies/reportlab/LICENSE"
+    }
+  ]
+}

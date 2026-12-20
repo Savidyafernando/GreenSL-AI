@@ -1,0 +1,443 @@
+{
+  "model_name": "distilbert-base-uncased",
+  "training_parameters": {
+    "max_length": 256,
+    "train_batch_size": 8,
+    "eval_batch_size": 8,
+    "learning_rate": 2e-05,
+    "epochs": 5,
+    "weight_decay": 0.01,
+    "seed": 20260820,
+    "fp16": true,
+    "source_aware_sampling": {
+      "public_source_weight": 3.0,
+      "synthetic_source_weight": 1.0,
+      "class_frequency_component": "sqrt(avg_class_count/class_count), clipped 0.75-1.50",
+      "row_duplication": false
+    }
+  },
+  "device": {
+    "torch_version": "2.13.0+cu126",
+    "torch_cuda": "12.6",
+    "cuda": true,
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "allocated_gpu_memory_mb": 0.0
+  },
+  "epochs_completed": 5.0,
+  "best_checkpoint": "<original-research-backend>/ml_outputs/v2/trainer_checkpoints/checkpoint-715",
+  "best_validation_metric": 0.8976899538601665,
+  "validation_metrics": {
+    "eval_loss": 1.6176179647445679,
+    "eval_accuracy": 0.8989547038327527,
+    "eval_macro_precision": 0.931973544973545,
+    "eval_macro_recall": 0.8909740259740259,
+    "eval_macro_f1": 0.8976899538601665,
+    "eval_weighted_f1": 0.9126820165444229,
+    "eval_runtime": 0.8607,
+    "eval_samples_per_second": 333.434,
+    "eval_steps_per_second": 41.824,
+    "epoch": 5.0
+  },
+  "v2_overall_test_metrics": {
+    "subset": "v2_all",
+    "sample_count": 325,
+    "accuracy": 0.8461538461538461,
+    "macro_precision": 0.924127194644436,
+    "macro_recall": 0.8947001763668431,
+    "macro_f1": 0.8902096653638129,
+    "weighted_f1": 0.8451278487725168
+  },
+  "v2_public_only_test_metrics": {
+    "subset": "v2_public",
+    "sample_count": 95,
+    "accuracy": 0.49473684210526314,
+    "macro_precision": 0.3453086805013783,
+    "macro_recall": 0.3588235294117647,
+    "macro_f1": 0.31981226147416897,
+    "weighted_f1": 0.42895604707561785
+  },
+  "v2_synthetic_only_test_metrics": {
+    "subset": "v2_synthetic",
+    "sample_count": 230,
+    "accuracy": 0.991304347826087,
+    "macro_precision": 0.9920634920634922,
+    "macro_recall": 0.9880952380952381,
+    "macro_f1": 0.9887445887445888,
+    "weighted_f1": 0.9910671936758892
+  },
+  "v2_on_original_v1_public_holdout_metrics": {
+    "subset": "v1_public_holdout",
+    "sample_count": 62,
+    "accuracy": 0.24193548387096775,
+    "macro_precision": 0.21626984126984128,
+    "macro_recall": 0.23148148148148145,
+    "macro_f1": 0.18784548784548785,
+    "weighted_f1": 0.17944958267538913
+  },
+  "v1_public_baseline_metrics": {
+    "accuracy": 0.3065,
+    "macro_f1": 0.2574,
+    "rule_baseline_accuracy": 0.4677
+  },
+  "class_count": 45,
+  "train_size": 1143,
+  "validation_size": 287,
+  "test_size": 325,
+  "v1_public_holdout_size": 62,
+  "v1_public_holdout_overlap_removed": {
+    "train": 62,
+    "validation": 0
+  },
+  "top_5_f1_classes": [
+    {
+      "label": "EE1",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5.0
+    },
+    {
+      "label": "EE2",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6.0
+    },
+    {
+      "label": "EE3",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5.0
+    },
+    {
+      "label": "EE6",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5.0
+    },
+    {
+      "label": "EE7",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6.0
+    }
+  ],
+  "bottom_5_f1_classes": [
+    {
+      "label": "EQ3",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1.0
+    },
+    {
+      "label": "EQ6",
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1": 0.3333333333333333,
+      "support": 20.0
+    },
+    {
+      "label": "EE5",
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4,
+      "support": 8.0
+    },
+    {
+      "label": "OTHER",
+      "precision": 0.375,
+      "recall": 0.75,
+      "f1": 0.5,
+      "support": 4.0
+    },
+    {
+      "label": "EE4",
+      "precision": 0.38461538461538464,
+      "recall": 1.0,
+      "f1": 0.5555555555555556,
+      "support": 5.0
+    }
+  ],
+  "focus_class_performance": {
+    "OTHER": {
+      "precision": 0.375,
+      "recall": 0.75,
+      "f1": 0.5,
+      "support": 4.0
+    },
+    "EE1": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5.0
+    },
+    "EE4": {
+      "precision": 0.38461538461538464,
+      "recall": 1.0,
+      "f1": 0.5555555555555556,
+      "support": 5.0
+    },
+    "EE5": {
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4,
+      "support": 8.0
+    },
+    "EQ5": {
+      "precision": 0.5689655172413793,
+      "recall": 0.7333333333333333,
+      "f1": 0.6407766990291263,
+      "support": 45.0
+    },
+    "EQ6": {
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1": 0.3333333333333333,
+      "support": 20.0
+    },
+    "EQ7": {
+      "precision": 0.8333333333333334,
+      "recall": 0.5555555555555556,
+      "f1": 0.6666666666666666,
+      "support": 9.0
+    },
+    "EQ3": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1.0
+    }
+  },
+  "common_confusion_pairs": [
+    {
+      "true_label": "EQ6",
+      "predicted_label": "EQ5",
+      "count": 16
+    },
+    {
+      "true_label": "EQ5",
+      "predicted_label": "EE4",
+      "count": 5
+    },
+    {
+      "true_label": "EQ5",
+      "predicted_label": "OTHER",
+      "count": 5
+    },
+    {
+      "true_label": "EE5",
+      "predicted_label": "EQ5",
+      "count": 2
+    },
+    {
+      "true_label": "EE5",
+      "predicted_label": "EQ3",
+      "count": 2
+    },
+    {
+      "true_label": "EQ5",
+      "predicted_label": "EQ3",
+      "count": 2
+    },
+    {
+      "true_label": "EQ7",
+      "predicted_label": "EQ5",
+      "count": 2
+    },
+    {
+      "true_label": "MR7",
+      "predicted_label": "EQ5",
+      "count": 2
+    },
+    {
+      "true_label": "EE5",
+      "predicted_label": "EE4",
+      "count": 1
+    },
+    {
+      "true_label": "EE5",
+      "predicted_label": "EQ7",
+      "count": 1
+    },
+    {
+      "true_label": "EQ1",
+      "predicted_label": "EQ3",
+      "count": 1
+    },
+    {
+      "true_label": "EQ2",
+      "predicted_label": "EQ5",
+      "count": 1
+    },
+    {
+      "true_label": "EQ3",
+      "predicted_label": "EQ5",
+      "count": 1
+    },
+    {
+      "true_label": "EQ7",
+      "predicted_label": "EE4",
+      "count": 1
+    },
+    {
+      "true_label": "EQ7",
+      "predicted_label": "EQ3",
+      "count": 1
+    }
+  ],
+  "v1_public_holdout_confusion_pairs": [
+    {
+      "true_label": "OTHER",
+      "predicted_label": "EE4",
+      "count": 8
+    },
+    {
+      "true_label": "EE1",
+      "predicted_label": "EQ5",
+      "count": 7
+    },
+    {
+      "true_label": "EQ3",
+      "predicted_label": "EE4",
+      "count": 4
+    },
+    {
+      "true_label": "EE5",
+      "predicted_label": "EQ5",
+      "count": 3
+    },
+    {
+      "true_label": "EQ7",
+      "predicted_label": "EQ5",
+      "count": 3
+    },
+    {
+      "true_label": "EE5",
+      "predicted_label": "EE4",
+      "count": 2
+    },
+    {
+      "true_label": "EE6",
+      "predicted_label": "EQ5",
+      "count": 2
+    },
+    {
+      "true_label": "SM2",
+      "predicted_label": "EQ5",
+      "count": 2
+    },
+    {
+      "true_label": "EE1",
+      "predicted_label": "EE5",
+      "count": 1
+    },
+    {
+      "true_label": "EE3",
+      "predicted_label": "EQ3",
+      "count": 1
+    },
+    {
+      "true_label": "EE3",
+      "predicted_label": "EQ5",
+      "count": 1
+    },
+    {
+      "true_label": "EE3",
+      "predicted_label": "EE4",
+      "count": 1
+    },
+    {
+      "true_label": "EE4",
+      "predicted_label": "EQ4",
+      "count": 1
+    },
+    {
+      "true_label": "EE4",
+      "predicted_label": "EQ3",
+      "count": 1
+    },
+    {
+      "true_label": "EQ1",
+      "predicted_label": "EQ5",
+      "count": 1
+    }
+  ],
+  "public_confidence_analysis": {
+    "sample_count": 95,
+    "mean_confidence_correct": 0.23356741444861634,
+    "mean_confidence_incorrect": 0.205310577681909,
+    "thresholds": [
+      {
+        "threshold": 0.5,
+        "retained": 2,
+        "coverage": 0.021052631578947368,
+        "accuracy": 1.0
+      },
+      {
+        "threshold": 0.6,
+        "retained": 1,
+        "coverage": 0.010526315789473684,
+        "accuracy": 1.0
+      },
+      {
+        "threshold": 0.7,
+        "retained": 0,
+        "coverage": 0.0,
+        "accuracy": 0
+      },
+      {
+        "threshold": 0.8,
+        "retained": 0,
+        "coverage": 0.0,
+        "accuracy": 0
+      }
+    ]
+  },
+  "v1_holdout_confidence_analysis": {
+    "sample_count": 62,
+    "mean_confidence_correct": 0.32455526292324066,
+    "mean_confidence_incorrect": 0.2529110447206396,
+    "thresholds": [
+      {
+        "threshold": 0.5,
+        "retained": 3,
+        "coverage": 0.04838709677419355,
+        "accuracy": 0.6666666666666666
+      },
+      {
+        "threshold": 0.6,
+        "retained": 0,
+        "coverage": 0.0,
+        "accuracy": 0
+      },
+      {
+        "threshold": 0.7,
+        "retained": 0,
+        "coverage": 0.0,
+        "accuracy": 0
+      },
+      {
+        "threshold": 0.8,
+        "retained": 0,
+        "coverage": 0.0,
+        "accuracy": 0
+      }
+    ]
+  },
+  "training_duration_seconds": 63.45,
+  "timestamp": "2026-08-21T07:51:33.067535Z",
+  "model_save_path": "<original-research-backend>/models/uda_distilbert_v2",
+  "outputs": {
+    "results_json": "<original-research-backend>/ml_outputs/v2/uda_v2_training_results.json",
+    "comparison_json": "<original-research-backend>/ml_outputs/v2/uda_v1_v2_comparison.json",
+    "confusion_matrix_csv": "<original-research-backend>/ml_outputs/v2/uda_v2_confusion_matrix.csv",
+    "all_test_predictions": "<original-research-backend>/ml_outputs/v2/uda_v2_all_test_predictions.csv",
+    "public_test_predictions": "<original-research-backend>/ml_outputs/v2/uda_v2_public_test_predictions.csv",
+    "v1_public_holdout_predictions": "<original-research-backend>/ml_outputs/v2/uda_v2_v1_public_holdout_predictions.csv"
+  }
+}

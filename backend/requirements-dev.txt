@@ -1,0 +1,5 @@
+-r requirements.txt
+accelerate==1.14.0
+pytest>=8,<10
+httpx==0.28.1
+reportlab==4.5.1

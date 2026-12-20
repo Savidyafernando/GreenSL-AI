@@ -1,0 +1,501 @@
+{
+    "files":  [
+                  {
+                      "source":  "backend\\green_assessment\\api.py",
+                      "destination":  "backend\\green_assessment\\api.py",
+                      "bytes":  1024,
+                      "copied_sha256":  "2F9D09137E128A559820D08F86A5BCD6B4E4620472487AE8B6DB09806EE945C2",
+                      "source_sha256":  "2F9D09137E128A559820D08F86A5BCD6B4E4620472487AE8B6DB09806EE945C2",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\database.py",
+                      "destination":  "backend\\green_assessment\\database.py",
+                      "bytes":  7673,
+                      "copied_sha256":  "01E83A575FC048B7D41C9C2187EE465AF6E474EA677B4C6DD38780FCFC076B93",
+                      "source_sha256":  "77FD7038D11EB1A0E6054FDE8A98E75EF4477C2158E5FE0D261051419E334C45",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\evaluate_accuracy.py",
+                      "destination":  "backend\\green_assessment\\evaluate_accuracy.py",
+                      "bytes":  2940,
+                      "copied_sha256":  "8DF9619F3D104D1292714ECD9CC0C1C8833E242175B8CA00ABAB9F39DDAB6C26",
+                      "source_sha256":  "AAE9D25E16209CD1BFF657B1D6033B28B756022B086BB422A47C9003C6BDF7BB",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\models.py",
+                      "destination":  "backend\\green_assessment\\models.py",
+                      "bytes":  21786,
+                      "copied_sha256":  "9566E9BCBD9DD1F94139CEDB2A9F9BC72035F5ADD6267FD128E9A325285A437A",
+                      "source_sha256":  "9566E9BCBD9DD1F94139CEDB2A9F9BC72035F5ADD6267FD128E9A325285A437A",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\schemas.py",
+                      "destination":  "backend\\green_assessment\\schemas.py",
+                      "bytes":  23839,
+                      "copied_sha256":  "D0EC275D1717308313F1DBD1F233721A8B6E2684D53A6A487419002C10A6EEA5",
+                      "source_sha256":  "D0EC275D1717308313F1DBD1F233721A8B6E2684D53A6A487419002C10A6EEA5",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\__init__.py",
+                      "destination":  "backend\\green_assessment\\__init__.py",
+                      "bytes":  2,
+                      "copied_sha256":  "7EB70257593DA06F682A3DDDA54A9D260D4FC514F645237F5CA74B08F8DA61A6",
+                      "source_sha256":  "7EB70257593DA06F682A3DDDA54A9D260D4FC514F645237F5CA74B08F8DA61A6",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\models\\uda_distilbert\\config.json",
+                      "destination":  "backend\\green_assessment\\models\\uda_distilbert\\config.json",
+                      "bytes":  2258,
+                      "copied_sha256":  "3906807F0A74AB9D808B9FAC8DFA83F2D7CC01E00C95AA684B1CF85B7D57DECB",
+                      "source_sha256":  "3906807F0A74AB9D808B9FAC8DFA83F2D7CC01E00C95AA684B1CF85B7D57DECB",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\models\\uda_distilbert\\id2label.json",
+                      "destination":  "backend\\green_assessment\\models\\uda_distilbert\\id2label.json",
+                      "bytes":  719,
+                      "copied_sha256":  "77F101E087FEBE63D0FED7C273D6E2CECE4082C159DE6764ED062788C7CD4E57",
+                      "source_sha256":  "77F101E087FEBE63D0FED7C273D6E2CECE4082C159DE6764ED062788C7CD4E57",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\models\\uda_distilbert\\label2id.json",
+                      "destination":  "backend\\green_assessment\\models\\uda_distilbert\\label2id.json",
+                      "bytes":  629,
+                      "copied_sha256":  "71FA474C2E765969BBE573C1781FB73C54ED70F00EB91D84514BA024827AB849",
+                      "source_sha256":  "71FA474C2E765969BBE573C1781FB73C54ED70F00EB91D84514BA024827AB849",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\models\\uda_distilbert\\model.safetensors",
+                      "destination":  "backend\\green_assessment\\models\\uda_distilbert\\model.safetensors",
+                      "bytes":  267964844,
+                      "copied_sha256":  "61A74BB8BAB1ABBF356E943D81EE923B264F2A08EAF2FDF855DFCE2AC6D5A5F1",
+                      "source_sha256":  "61A74BB8BAB1ABBF356E943D81EE923B264F2A08EAF2FDF855DFCE2AC6D5A5F1",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\models\\uda_distilbert\\tokenizer.json",
+                      "destination":  "backend\\green_assessment\\models\\uda_distilbert\\tokenizer.json",
+                      "bytes":  711661,
+                      "copied_sha256":  "0D3AEF594EDD5F9B53E7F814277A9171DC70FF93EB66BDA6E01F7AA53997D963",
+                      "source_sha256":  "0D3AEF594EDD5F9B53E7F814277A9171DC70FF93EB66BDA6E01F7AA53997D963",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\models\\uda_distilbert\\tokenizer_config.json",
+                      "destination":  "backend\\green_assessment\\models\\uda_distilbert\\tokenizer_config.json",
+                      "bytes":  366,
+                      "copied_sha256":  "71CD48543BEC670F50E0C9C3556DF16B1F58EA720EAD6A1B4675F08870C60B17",
+                      "source_sha256":  "71CD48543BEC670F50E0C9C3556DF16B1F58EA720EAD6A1B4675F08870C60B17",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\routers\\dataset.py",
+                      "destination":  "backend\\green_assessment\\routers\\dataset.py",
+                      "bytes":  10983,
+                      "copied_sha256":  "459F02F9E724A4CB16AECA55E08451FB458F5E2F40196C6B95FBCA6EE346F4C0",
+                      "source_sha256":  "459F02F9E724A4CB16AECA55E08451FB458F5E2F40196C6B95FBCA6EE346F4C0",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\routers\\framework_data.py",
+                      "destination":  "backend\\green_assessment\\routers\\framework_data.py",
+                      "bytes":  2073,
+                      "copied_sha256":  "76FD8C383D14BC4550A08AA4FAF2103B23051EBE59890AC73EEA82222335958E",
+                      "source_sha256":  "76FD8C383D14BC4550A08AA4FAF2103B23051EBE59890AC73EEA82222335958E",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\routers\\projects.py",
+                      "destination":  "backend\\green_assessment\\routers\\projects.py",
+                      "bytes":  33117,
+                      "copied_sha256":  "76D25C9D60336C2FCEDA32929A462241A019B11B2FA947A7CB75EEF6E3F390E8",
+                      "source_sha256":  "76D25C9D60336C2FCEDA32929A462241A019B11B2FA947A7CB75EEF6E3F390E8",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\routers\\uda.py",
+                      "destination":  "backend\\green_assessment\\routers\\uda.py",
+                      "bytes":  4246,
+                      "copied_sha256":  "2DD9AC38B85A86FB252336A0D150865144E33B76275CDEB2261E7381ED2AFD92",
+                      "source_sha256":  "2DD9AC38B85A86FB252336A0D150865144E33B76275CDEB2261E7381ED2AFD92",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\routers\\uda_analysis.py",
+                      "destination":  "backend\\green_assessment\\routers\\uda_analysis.py",
+                      "bytes":  2731,
+                      "copied_sha256":  "1EE9C401491F2E99D5B727D8BB94277245D49F2538177AB4A35EE9CC3C9CA45A",
+                      "source_sha256":  "1EE9C401491F2E99D5B727D8BB94277245D49F2538177AB4A35EE9CC3C9CA45A",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\routers\\uda_assessments.py",
+                      "destination":  "backend\\green_assessment\\routers\\uda_assessments.py",
+                      "bytes":  17498,
+                      "copied_sha256":  "6863697A2E326F8885701CA4B6428D37BB801CB11EFF09F2B2CB879578A20D80",
+                      "source_sha256":  "6863697A2E326F8885701CA4B6428D37BB801CB11EFF09F2B2CB879578A20D80",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\routers\\uda_evidence_scoring.py",
+                      "destination":  "backend\\green_assessment\\routers\\uda_evidence_scoring.py",
+                      "bytes":  2077,
+                      "copied_sha256":  "A31322680AD9DAA093A8D89A5D08EEA8C03FE1E7042F43F232BB00A56A9EBFA7",
+                      "source_sha256":  "A31322680AD9DAA093A8D89A5D08EEA8C03FE1E7042F43F232BB00A56A9EBFA7",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\routers\\__init__.py",
+                      "destination":  "backend\\green_assessment\\routers\\__init__.py",
+                      "bytes":  2,
+                      "copied_sha256":  "7EB70257593DA06F682A3DDDA54A9D260D4FC514F645237F5CA74B08F8DA61A6",
+                      "source_sha256":  "7EB70257593DA06F682A3DDDA54A9D260D4FC514F645237F5CA74B08F8DA61A6",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\seed\\uda_seed.py",
+                      "destination":  "backend\\green_assessment\\seed\\uda_seed.py",
+                      "bytes":  170480,
+                      "copied_sha256":  "6914685C0E7933B77E996D467C82754393734AC8D720DFECDC82E631B30DFADC",
+                      "source_sha256":  "6914685C0E7933B77E996D467C82754393734AC8D720DFECDC82E631B30DFADC",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\seed\\__init__.py",
+                      "destination":  "backend\\green_assessment\\seed\\__init__.py",
+                      "bytes":  2,
+                      "copied_sha256":  "7EB70257593DA06F682A3DDDA54A9D260D4FC514F645237F5CA74B08F8DA61A6",
+                      "source_sha256":  "7EB70257593DA06F682A3DDDA54A9D260D4FC514F645237F5CA74B08F8DA61A6",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\services\\dataset_source_pipeline.py",
+                      "destination":  "backend\\green_assessment\\services\\dataset_source_pipeline.py",
+                      "bytes":  17388,
+                      "copied_sha256":  "2DDC028A19A8B0B03AE01CD00206357AFED8E137FDF8B638647613F5E1644408",
+                      "source_sha256":  "2DDC028A19A8B0B03AE01CD00206357AFED8E137FDF8B638647613F5E1644408",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\services\\document_extraction.py",
+                      "destination":  "backend\\green_assessment\\services\\document_extraction.py",
+                      "bytes":  7866,
+                      "copied_sha256":  "6FFC80477EF7E10FD60D0B554C66F6EB85A5DE9D956370D55D55894EDBBAFDCF",
+                      "source_sha256":  "59B73A9DE0CA0CE0A1F59435FF338A9E8982B0743330F93FB1B328FA17CB6779",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\services\\recommendations.py",
+                      "destination":  "backend\\green_assessment\\services\\recommendations.py",
+                      "bytes":  4565,
+                      "copied_sha256":  "C884E7546DBAD9BCA9A5F11B362B2B7EE565FFF351DCFB7B62690FB739131363",
+                      "source_sha256":  "C884E7546DBAD9BCA9A5F11B362B2B7EE565FFF351DCFB7B62690FB739131363",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\services\\scoring.py",
+                      "destination":  "backend\\green_assessment\\services\\scoring.py",
+                      "bytes":  5403,
+                      "copied_sha256":  "5ADC74FB307E3BBD5F6AF89C923A5FB7136427A95E1C7588A0DE8523634233F6",
+                      "source_sha256":  "5ADC74FB307E3BBD5F6AF89C923A5FB7136427A95E1C7588A0DE8523634233F6",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\services\\text_chunking.py",
+                      "destination":  "backend\\green_assessment\\services\\text_chunking.py",
+                      "bytes":  3848,
+                      "copied_sha256":  "07A382D37468D91F3C26A7C5CE07D5B75F4AF8832F2A7D009A16F30A45DBE334",
+                      "source_sha256":  "07A382D37468D91F3C26A7C5CE07D5B75F4AF8832F2A7D009A16F30A45DBE334",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\services\\uda_balanced_dataset.py",
+                      "destination":  "backend\\green_assessment\\services\\uda_balanced_dataset.py",
+                      "bytes":  53731,
+                      "copied_sha256":  "928C2AF05AC74A386EFD84DBDBBEC43CAF0EB7CABA7F68AEB900FE5E21C40B32",
+                      "source_sha256":  "3AAEA15D1045539B8E71350D76335F82B714788EC358B7463D4675E18AD352CA",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\services\\uda_evidence_scoring.py",
+                      "destination":  "backend\\green_assessment\\services\\uda_evidence_scoring.py",
+                      "bytes":  22742,
+                      "copied_sha256":  "5D5AB43D8FD4B364AE83A41DCB67453C74FD181ECFA185EC8CD502046D5111BE",
+                      "source_sha256":  "5D5AB43D8FD4B364AE83A41DCB67453C74FD181ECFA185EC8CD502046D5111BE",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\services\\uda_evidence_value_extraction.py",
+                      "destination":  "backend\\green_assessment\\services\\uda_evidence_value_extraction.py",
+                      "bytes":  22157,
+                      "copied_sha256":  "11B8C0301C9AB363F74672F20DE1D3555A4A2CD54DAB776850F14838FF8052F7",
+                      "source_sha256":  "8921D3FA4E911A55563863E5D8FA485D990CDAD55E133CF8B7143478997D2C65",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\services\\uda_label_suggestions.py",
+                      "destination":  "backend\\green_assessment\\services\\uda_label_suggestions.py",
+                      "bytes":  34367,
+                      "copied_sha256":  "5444BF9C829B4A45247F3F57ED4918819FFA591EA165BDEA52E8F5CC622B67D4",
+                      "source_sha256":  "5444BF9C829B4A45247F3F57ED4918819FFA591EA165BDEA52E8F5CC622B67D4",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\services\\uda_model_inference.py",
+                      "destination":  "backend\\green_assessment\\services\\uda_model_inference.py",
+                      "bytes":  5403,
+                      "copied_sha256":  "10FCDDDAF80CF49BCAF307B0682D78F99F15735E7FF338AB65C5DACF59EC665F",
+                      "source_sha256":  "BACF2611BF3D7C1CAD7517966B9133942112B2C8B3789A674F96427907F5A1AD",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\services\\uda_preassessment_levels.py",
+                      "destination":  "backend\\green_assessment\\services\\uda_preassessment_levels.py",
+                      "bytes":  1449,
+                      "copied_sha256":  "056BA257C33C430720A24033E5A167AE8B5CCA76D84E630AA4A36722E8696CB4",
+                      "source_sha256":  "056BA257C33C430720A24033E5A167AE8B5CCA76D84E630AA4A36722E8696CB4",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\services\\uda_project_analysis.py",
+                      "destination":  "backend\\green_assessment\\services\\uda_project_analysis.py",
+                      "bytes":  16320,
+                      "copied_sha256":  "63F60D00A4B9C59A2DB3D875AB992392706FFDE14C67431002EDAC9500959368",
+                      "source_sha256":  "63F60D00A4B9C59A2DB3D875AB992392706FFDE14C67431002EDAC9500959368",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\services\\uda_provisional_labelling.py",
+                      "destination":  "backend\\green_assessment\\services\\uda_provisional_labelling.py",
+                      "bytes":  14153,
+                      "copied_sha256":  "735D01DC8848DD3ADE5D0654E7988668BF56D54E2CFD7950C8B85ACD22D19B6E",
+                      "source_sha256":  "E5E7F0B638C900070491ED6F4559420F41F2C56289CF418088F5AC04119B186D",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\services\\uda_recommendations.py",
+                      "destination":  "backend\\green_assessment\\services\\uda_recommendations.py",
+                      "bytes":  19009,
+                      "copied_sha256":  "F738CB081BA7BB9729D0ADFA67EFA3FE4556CD5E52302103DFC716127114E588",
+                      "source_sha256":  "F738CB081BA7BB9729D0ADFA67EFA3FE4556CD5E52302103DFC716127114E588",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\services\\uda_scoring.py",
+                      "destination":  "backend\\green_assessment\\services\\uda_scoring.py",
+                      "bytes":  6299,
+                      "copied_sha256":  "E490C9138F97735E5C644F6D12A471ED5F7DE3E0C5554170C40B0E598FEF3DA9",
+                      "source_sha256":  "E490C9138F97735E5C644F6D12A471ED5F7DE3E0C5554170C40B0E598FEF3DA9",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\green_assessment\\services\\__init__.py",
+                      "destination":  "backend\\green_assessment\\services\\__init__.py",
+                      "bytes":  2,
+                      "copied_sha256":  "7EB70257593DA06F682A3DDDA54A9D260D4FC514F645237F5CA74B08F8DA61A6",
+                      "source_sha256":  "7EB70257593DA06F682A3DDDA54A9D260D4FC514F645237F5CA74B08F8DA61A6",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "frontend\\src\\app\\green-assessment\\green-assessment.css",
+                      "destination":  "frontend\\src\\app\\green-assessment\\green-assessment.css",
+                      "bytes":  37294,
+                      "copied_sha256":  "9F2ECFC6FD614F798F2717B08744891DAA76A9D82DB5F8E2C1EDF0A5F2B09D87",
+                      "source_sha256":  "9F2ECFC6FD614F798F2717B08744891DAA76A9D82DB5F8E2C1EDF0A5F2B09D87",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "frontend\\src\\app\\green-assessment\\layout.js",
+                      "destination":  "frontend\\src\\app\\green-assessment\\layout.js",
+                      "bytes":  1307,
+                      "copied_sha256":  "F9B1A2EDA505B9342CC960F1A04325DEC5C54CBAE2C2451F573F1E0CD111F25C",
+                      "source_sha256":  "F9B1A2EDA505B9342CC960F1A04325DEC5C54CBAE2C2451F573F1E0CD111F25C",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "frontend\\src\\app\\green-assessment\\page.js",
+                      "destination":  "frontend\\src\\app\\green-assessment\\page.js",
+                      "bytes":  2230,
+                      "copied_sha256":  "07628DFA89792D28D034637562F91F7D3178AC512FC30A53F99EF1C5BBDBAAFA",
+                      "source_sha256":  "330D1F587A18DC8FC4CC54E418E6320B5E17EB934A9A6F22F5E27F0472FB66F2",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "frontend\\src\\app\\green-assessment\\criteria\\page.js",
+                      "destination":  "frontend\\src\\app\\green-assessment\\criteria\\page.js",
+                      "bytes":  7638,
+                      "copied_sha256":  "DCEF85602E60BC23AED2D38FC3CBB7931A5057D9D8B3C437D21B6F0814DDD3E5",
+                      "source_sha256":  "DCEF85602E60BC23AED2D38FC3CBB7931A5057D9D8B3C437D21B6F0814DDD3E5",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "frontend\\src\\app\\green-assessment\\dataset\\page.js",
+                      "destination":  "frontend\\src\\app\\green-assessment\\dataset\\page.js",
+                      "bytes":  21895,
+                      "copied_sha256":  "BCFD89EA06CCBAE29C340BCC31F61A52D8A6ABC65F217C50ECBD142F8B39FC60",
+                      "source_sha256":  "BCFD89EA06CCBAE29C340BCC31F61A52D8A6ABC65F217C50ECBD142F8B39FC60",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "frontend\\src\\app\\green-assessment\\projects\\page.js",
+                      "destination":  "frontend\\src\\app\\green-assessment\\projects\\page.js",
+                      "bytes":  7372,
+                      "copied_sha256":  "09023DE503D292732D7A82521E48EF0BAD4EA0E66A446C84BE5A49C599AF9337",
+                      "source_sha256":  "09023DE503D292732D7A82521E48EF0BAD4EA0E66A446C84BE5A49C599AF9337",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "frontend\\src\\app\\green-assessment\\projects\\create\\page.js",
+                      "destination":  "frontend\\src\\app\\green-assessment\\projects\\create\\page.js",
+                      "bytes":  4597,
+                      "copied_sha256":  "BD5EEC2474FD0A06097F2364B2B970E120CAB36B6C537D3D6BDA6EE10D031156",
+                      "source_sha256":  "BD5EEC2474FD0A06097F2364B2B970E120CAB36B6C537D3D6BDA6EE10D031156",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "frontend\\src\\app\\green-assessment\\projects\\[id]\\page.js",
+                      "destination":  "frontend\\src\\app\\green-assessment\\projects\\[id]\\page.js",
+                      "bytes":  15963,
+                      "copied_sha256":  "4A8A9ED0E3FB845204D0591D5AB686A5F271045A6202594A201A64B7D0E22C70",
+                      "source_sha256":  "4A8A9ED0E3FB845204D0591D5AB686A5F271045A6202594A201A64B7D0E22C70",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "frontend\\src\\app\\green-assessment\\projects\\[id]\\analysis\\page.js",
+                      "destination":  "frontend\\src\\app\\green-assessment\\projects\\[id]\\analysis\\page.js",
+                      "bytes":  38548,
+                      "copied_sha256":  "A5004D57F00FB624C67645C3C15C1CD1AD89EA90A148FD8DF5424B0016A927E2",
+                      "source_sha256":  "A5004D57F00FB624C67645C3C15C1CD1AD89EA90A148FD8DF5424B0016A927E2",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "frontend\\src\\app\\green-assessment\\projects\\[id]\\assessment\\page.js",
+                      "destination":  "frontend\\src\\app\\green-assessment\\projects\\[id]\\assessment\\page.js",
+                      "bytes":  16484,
+                      "copied_sha256":  "33A789E4960318B1DEAC347176F89FD1AA4CFFB941C36FDB82850D7DE7271DD2",
+                      "source_sha256":  "33A789E4960318B1DEAC347176F89FD1AA4CFFB941C36FDB82850D7DE7271DD2",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "frontend\\src\\app\\green-assessment\\projects\\[id]\\documents\\page.js",
+                      "destination":  "frontend\\src\\app\\green-assessment\\projects\\[id]\\documents\\page.js",
+                      "bytes":  18916,
+                      "copied_sha256":  "6C91D7BB818050AF854BE986A522782C53237911226E211FFD2921DBEA6522F4",
+                      "source_sha256":  "6C91D7BB818050AF854BE986A522782C53237911226E211FFD2921DBEA6522F4",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "frontend\\src\\app\\green-assessment\\projects\\[id]\\recommendations\\page.js",
+                      "destination":  "frontend\\src\\app\\green-assessment\\projects\\[id]\\recommendations\\page.js",
+                      "bytes":  21880,
+                      "copied_sha256":  "F590F4FAFD1884A551F0A93A7E773546AFFFBBF8DB275F12001D8C10B3D06DF6",
+                      "source_sha256":  "F590F4FAFD1884A551F0A93A7E773546AFFFBBF8DB275F12001D8C10B3D06DF6",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "frontend\\src\\app\\green-assessment\\projects\\[id]\\score\\page.js",
+                      "destination":  "frontend\\src\\app\\green-assessment\\projects\\[id]\\score\\page.js",
+                      "bytes":  16267,
+                      "copied_sha256":  "12DDF5F37C449DF1F97EC193F73C7C7E40B42D9BC941B24D08D0C0F3D99CBA89",
+                      "source_sha256":  "D22FD5134549333099B60942DEEC2DDBEB5B9764847A106DDB9611CE78939FD0",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "frontend\\src\\lib\\green-assessment\\api.js",
+                      "destination":  "frontend\\src\\lib\\green-assessment\\api.js",
+                      "bytes":  778,
+                      "copied_sha256":  "CA617F4249683D0EE642F7CFAE159B8ED1D4F9C91B29198CB97A2BC891903420",
+                      "source_sha256":  "05317BD89D9888EC967CE42687F2660477AF6BD20463F2561DBE09D85D6816B2",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "frontend\\src\\lib\\green-assessment\\prototypeData.js",
+                      "destination":  "frontend\\src\\lib\\green-assessment\\prototypeData.js",
+                      "bytes":  1814,
+                      "copied_sha256":  "19B13ED13FF244E108660A10144B7E7AB08501FCEF66F079234708215D30E9E7",
+                      "source_sha256":  "19B13ED13FF244E108660A10144B7E7AB08501FCEF66F079234708215D30E9E7",
+                      "origin":  "team"
+                  },
+                  {
+                      "source":  "backend\\app\\ml\\train_distilbert.py",
+                      "destination":  "research\\training\\train_distilbert.py",
+                      "bytes":  18867,
+                      "copied_sha256":  "97A103E38B474A1AF8BC0F5C60E32F94B870BDFB4BF7BCDC451A8584148EE369",
+                      "source_sha256":  "97E816886BA061765A62A1E7A0C0716D056B0AA33C2A0CD9CE4C91DC3AD6E46A",
+                      "origin":  "original research"
+                  },
+                  {
+                      "source":  "backend\\app\\ml\\train_distilbert_v2.py",
+                      "destination":  "research\\training\\train_distilbert_v2.py",
+                      "bytes":  28643,
+                      "copied_sha256":  "FFD07BFAE56AE23DA72F81394A3E46ACFD6A95AEDC272598D0B5BDBE95101E81",
+                      "source_sha256":  "E2F703E34E6C424BEEB4547FEACCF8AC1EDE920EC4651231843151E4936FDBE6",
+                      "origin":  "original research"
+                  },
+                  {
+                      "source":  "backend\\app\\ml\\__init__.py",
+                      "destination":  "research\\training\\__init__.py",
+                      "bytes":  1,
+                      "copied_sha256":  "01BA4719C80B6FE911B091A7C05124B64EEECE964E09C058EF8F9805DACA546B",
+                      "source_sha256":  "01BA4719C80B6FE911B091A7C05124B64EEECE964E09C058EF8F9805DACA546B",
+                      "origin":  "original research"
+                  },
+                  {
+                      "source":  "backend\\app\\scripts\\build_balanced_uda_dataset.py",
+                      "destination":  "research\\dataset_preparation\\build_balanced_uda_dataset.py",
+                      "bytes":  2822,
+                      "copied_sha256":  "084634EF51678A5129A3F647383E65E9C20D11977DAAC9B0C6A70A8F3312B830",
+                      "source_sha256":  "DF851E0632F122A549071FE9AB832124C51508097C01DF0AD91566112D465EC5",
+                      "origin":  "original research"
+                  },
+                  {
+                      "source":  "backend\\app\\scripts\\build_uda_v2_candidate_dataset.py",
+                      "destination":  "research\\dataset_preparation\\build_uda_v2_candidate_dataset.py",
+                      "bytes":  1406,
+                      "copied_sha256":  "F5EE7463D68324D84AB1F221B17772E116DADF0CB4D00A093885080A00A01B0A",
+                      "source_sha256":  "D8C5A7DF82253AE4CBF2E594CF6C249183EF2E9B2C44111D10E8478D52A30B3D",
+                      "origin":  "original research"
+                  },
+                  {
+                      "source":  "backend\\app\\scripts\\create_provisional_uda_labels.py",
+                      "destination":  "research\\dataset_preparation\\create_provisional_uda_labels.py",
+                      "bytes":  1434,
+                      "copied_sha256":  "8DF4EFE706A13A81114D8A7C9C03FC7A9F5CF7A94559186E6DE45425BD6975A9",
+                      "source_sha256":  "04692A24C7943A6F7C621E9D78C1510F1CC86FF740AA66D2C054F50FC888CAE6",
+                      "origin":  "original research"
+                  },
+                  {
+                      "source":  "backend\\app\\scripts\\generate_uda_label_suggestions.py",
+                      "destination":  "research\\dataset_preparation\\generate_uda_label_suggestions.py",
+                      "bytes":  3255,
+                      "copied_sha256":  "85247809C29C4E0344ACACACB2F993D75E983015B3EEDAA1DC7309C78FEAA2D4",
+                      "source_sha256":  "6406E05E70B3EF7261B83F96810C2B0B92CE74043A95C656F9D87D366669FB39",
+                      "origin":  "original research"
+                  },
+                  {
+                      "source":  "backend\\app\\scripts\\prepare_dataset_sources.py",
+                      "destination":  "research\\dataset_preparation\\prepare_dataset_sources.py",
+                      "bytes":  1362,
+                      "copied_sha256":  "E77D920368C4507F9096955285BA841E621B83C1C722862698E105484BF53C91",
+                      "source_sha256":  "0A7036A9AA992719EF5D16943F37A4F2AAC86E23998F973D16C8819E877DD879",
+                      "origin":  "original research"
+                  },
+                  {
+                      "source":  "backend\\app\\services\\uda_v2_dataset_expansion.py",
+                      "destination":  "research\\dataset_preparation\\uda_v2_dataset_expansion.py",
+                      "bytes":  26532,
+                      "copied_sha256":  "A6F517BFD534BFB24AC2E1A1201D60E9319602D3F5289D54481D9C0AA76629EC",
+                      "source_sha256":  "F1211E4D674A06C66C6B6B6EC57CAB17489903C8CF634097E01DAD979E2E8483",
+                      "origin":  "original research"
+                  }
+              ],
+    "note":  "Copy/adaptation provenance, not a redistribution license. Runtime model weights and text datasets remain excluded."
+}
